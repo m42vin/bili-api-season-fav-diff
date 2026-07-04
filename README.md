@@ -16,8 +16,11 @@ B站合集与收藏夹视频导出及差异对比工具，基于 [bilibili-api-p
 以下以 uv 为例，也可以使用 pip / poetry 等工具：
 
 ```bash
-# 安装 uv
+# macOS / Linux — 安装 uv
 curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# Windows (PowerShell) — 安装 uv
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 
 # 创建虚拟环境并安装依赖
 uv sync
@@ -29,7 +32,14 @@ pip install bilibili-api-python aiohttp
 ## 配置
 
 ```bash
+# macOS / Linux
 cp config.example.json config.json
+
+# Windows (PowerShell)
+Copy-Item config.example.json config.json
+
+# Windows (CMD)
+copy config.example.json config.json
 ```
 
 编辑 `config.json`，填入你的 B站凭证和目标 ID：
